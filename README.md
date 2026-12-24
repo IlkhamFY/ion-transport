@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo_dark.svg">
+    <img src="assets/logo_light.svg" alt="IONexp" width="520">
+  </picture>
+</p>
+
 # Ion transport
 
 Experimental conductivity, diffusivity and activation energy for lithium and sodium ion conductors, mined from the literature.
